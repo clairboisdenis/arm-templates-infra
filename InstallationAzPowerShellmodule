@@ -1,0 +1,4 @@
+#Installation of the Az PowerShell module, which can be performed by running the following
+#in an administrative PowerShell session:
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Install-Module -Name Az -Scope CurrentUser -Repository PSGallery –Force
